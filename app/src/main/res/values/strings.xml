@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Asim Secret</string>
+    <string name="brand_title">ASIM SECRET</string>
+    <string name="brand_slogan">YOUR DATA. YOUR IDENTITY. YOUR SECURITY.</string>
+    <string name="hero_headline">YOUR DIGITAL LIFE. PROTECTED.</string>
+    <string name="hero_subtitle">One secure place for your personal information, identity and important documents.</string>
+    <string name="verify_identity_title">VERIFY YOUR IDENTITY</string>
+    <string name="verify_identity_subtitle">Please verify your identity to unlock your secure data vault.</string>
+    <string name="verify_success_msg">IDENTITY VERIFIED. YOUR DATA VAULT IS UNLOCKED.</string>
+    <string name="verify_failure_msg">VERIFICATION FAILED. YOUR PROTECTED DATA REMAINS LOCKED.</string>
+</resources>

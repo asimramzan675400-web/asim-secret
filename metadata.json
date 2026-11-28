@@ -1,0 +1,8 @@
+{
+  "name": "Asim Secret",
+  "description": "Private digital data vault and biometric security platform for storing, organizing, and protecting personal, academic, and professional records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
